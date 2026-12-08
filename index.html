@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Project</title>
+</head>
+<body>
+
+
+    <header>
+        <h1>KODA Price Calculator</h1>
+        <p>Calcule o preço ideal para seus serviços.</p>
+    </header>
+
+    <main>
+        <section class="calculator">
+            <h2>Novo orçamento</h2>
+
+            <form id="price-form">
+
+                <div class="form-group">
+                    <label for="service">Nome do serviço</label>
+                    <input
+                        type="text"
+                        id="service"
+                        placeholder="Ex: Criação de Landing Page"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="hours">Horas de trabalho</label>
+                    <input
+                        type="number"
+                        id="hours"
+                        placeholder="Ex: 10"
+                        min="1"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="hourly-rate">Valor da sua hora (R$)</label>
+                    <input
+                        type="number"
+                        id="hourly-rate"
+                        placeholder="Ex: 50"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="cost">Custo operacional (R$)</label>
+                    <input
+                        type="number"
+                        id="cost"
+                        placeholder="Ex: 100"
+                        min="0"
+                        step="0.01"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="margin">Margem de lucro (%)</label>
+                    <input
+                        type="number"
+                        id="margin"
+                        placeholder="Ex: 30"
+                        min="0"
+                        max="99"
+                        required
+                    >
+                </div>
+
+                <button type="submit">
+                    Calcular preço
+                </button>
+
+            </form>
+        </section>
+
+        <section class="result">
+            <h2>Resultado</h2>
+            <p id="result-message">
+                Preencha os campos para calcular seu orçamento.
+            </p>
+        </section>
+
+        <section class="saved-quotes">
+            <h2>Orçamentos salvos</h2>
+            <div id="quotes-list"></div>
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
